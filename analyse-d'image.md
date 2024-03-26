@@ -39,7 +39,7 @@ sorted(intersections, key=lambda x: (round(x[1]/14)*14, round(x[0]))): Cette par
 
 Cette méthode peut être simplifier dans le cas d'utilisation avec la fonction goban puisque toute les intersections sont allignés cependant, si une autre méthode de détection d'intersection est utilisé, cette méthode de tri est la plus fiable étant donné que l'image n'est pas toujours droite et que les y peuvent être décalés de quelques pixels.
 ### Fonction label_intersections :
-cette fonction permet simplement d'associé à chaque intersections une lettre allant de 'aa' pour l'intersection en haut à gauche et 'tt' pour l'intersection en bas à droite.
+cette fonction permet simplement d'associé à chaque intersections une lettre allant de 'aa' pour l'intersection en haut à gauche et 'ss' pour l'intersection en bas à droite.
 Cette fonction servira ensuite à associé chaque pierre à la bonne intersection en suivant le format SGF (Smart game format) où les intersections sont recensées ce cette façon.
 ### Fonction find_nearest_intersection
 Cette fonction prend en entré les centre des cercles détectés grâce à la fonction detect_circles et les intersections triés et étiquetées qui ont été étiquetées et triées grâce aux 2 fonctions précédentes. La fonction find_nearest_intersection détermine quelle intersection dans la liste intersections est la plus proche du centre du cercle. Pour ce faire, la fonction parcourt chaque intersection dans la liste et calcule la distance euclidienne entre le centre du cercle et chaque intersection à l'aide de la formule de distance entre deux points dans un plan euclidien. En sortie elle donne donc l'intersection la plus proche du cercle recherché.
