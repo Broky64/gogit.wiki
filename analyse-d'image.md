@@ -17,7 +17,7 @@ Maintenant il faut déterminer la couleur des cercles pour savoir si ce sont des
 ### Fusion des doubles cercles :
 Certains cercles sont dédoublés malgré le paramètre de distance minimale entre les centres des cercles. Pour remédier à cela, une double boucle for permet de comparer la distance entre les cercles et si certains sont trop proches (ici 50 pixels mais modifiables selon les formats d'image) alors les deux cercles sont supprimés et un nouveau est créer avec son nouveau centre à mi-distance du centre des 2 anciens cercles.
 ## Fonction goban :
-Cette fonction permet de diviser l'image en 19 lignes et 19 colonnes, car quand le plateau est isolé du reste de l'image il suffit simplement de diviser l'image en 19x19 ce qui nous donne les bonnes intersections au bon endroit, les intersections sont ensuite stockée dans la liste coordonnees_intersections.
+Cette fonction permet de diviser l'image en 19 lignes et 19 colonnes, car quand le plateau est isolé du reste de l'image il suffit simplement de diviser l'image en 19x19 ce qui nous donne les bonnes intersections au bon endroit, les intersections sont ensuite stockée dans la liste coordonnees_intersections. Cette fonction utilise les différentes fonctions ci-dessous :
 ### Fonction sort_intersections :
 Cette fonction trie la liste d'intersections de manière particulière en utilisant une clé de tri définie par une fonction lambda.
 lambda x: (round(x[1]/14)*14, round(x[0])): Cette partie définit une fonction lambda qui prend un élément x (qui est supposé être une paire de coordonnées (x, y) d'une intersection) et retourne un tuple. Ce tuple contient deux éléments :
@@ -28,3 +28,8 @@ lambda x: (round(x[1]/14)*14, round(x[0])): Cette partie définit une fonction l
 sorted(intersections, key=lambda x: (round(x[1]/14)*14, round(x[0]))): Cette partie utilise la fonction sorted pour trier la liste intersections en utilisant la clé de tri définie par la fonction lambda expliquée ci-dessus. Cela signifie que les intersections seront triées d'abord selon leur position verticale, en regroupant les coordonnées y en multiples de 14, puis selon leur position horizontale.
 
 Cette méthode peut être simplifier dans le cas d'utilisation avec la fonction goban puisque toute les intersections sont allignés cependant, si une autre méthode de détection d'intersection est utilisé, cette méthode de tri est la plus fiable étant donné que l'image n'est pas toujours droite et que les y peuvent être décalés de quelques pixels.
+### Fonction label_intersections :
+cette fonction permet simplement d'associé à chaque intersections une lettre allant de 'aa' pour l'intersection en haut à gauche et 'tt' pour l'intersection en bas à droite.
+Cette fonction servira ensuite à associé chaque pierre à la bonne intersection en suivant le format SGF (Smart game format) où les intersections sont recensées ce cette façon.
+### Fonction find_nearest_intersection
+Cette fonction prend en entré les centre des cercles détectés grâce à la fonction detect_circles et les intersections triés et étiquetées qui ont été étiquetées et triées grâce aux 2 fonctions précédentes. La fonction find_nearest_intersection détermine quelle intersection dans la liste intersections est la plus proche du centre du cercle. Pour ce faire, la fonction parcourt chaque intersection dans la liste et calcule la distance euclidienne entre le centre du cercle et chaque intersection à l'aide de la formule de distance entre deux points dans un plan euclidien. En sortie elle donne donc l'intersection la plus proche du cercle recherché.
