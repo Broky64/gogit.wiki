@@ -1,9 +1,9 @@
 # Notre état de l'art du projet
-Afin de pouvoir être dans les meilleures condition a la réussite de notre projet un état de 'art se révéla être une nécessiter. En effet il permet de détailler les différentes fonctionnalité, les solution envisageable et les outils qui nous seront nécessaire a la réussite de notre projet 
+Afin de pouvoir être dans les meilleures condition a la réussite de notre projet un état de 'art se révéla être une nécessiter. En effet il permet de détailler les différentes fonctionnalité, les solution envisageable et les outils qui nous seront nécessaire a la réussite de notre projet. 
 ## Le sujet:
 Avant tous début de projet une compréhension approfondie du sujet que nous allons traiter est obligatoire. Notre but réaliser un système permettant la capture de partie de jeu de go en temps réelle et de générer le fichier sgf de la partie en question. 
 ## Le SADT:
-Avant tous debut de projet nous realison un sadt complet de notre projet. se sadt represente notre vision globalle du projet que nous voulons realiser au debut. au fure et a mesure de l'avancement du projet nous avons complete ou modifier le sadt pour l'adapter suivant la direction que prener notre projet. Cela nous a permit de découper les différente section a réaliser:
+Avant tous début de projet nous réalisons un sadt complet de notre projet. se sadt représente notre vision globale du projet que nous voulons réaliser au début. au furet et a mesure de l'avancement du projet nous avons complète ou modifier le sadt pour l'adapter suivant la direction que prenez notre projet. Cela nous a permit de découper les différente section a réaliser:
 * la partie serveur 
 * la partie analyse d'image
 * la partie mécanique (bras et bouton)
@@ -20,11 +20,12 @@ Tous d'abord la partie concernant le support de téléphone, la partie mécaniqu
 * régler la hauteur
 * régler les angles
 ### Fixer la base:
-Pour pouvoir fixer la base de notre bras articuler nous avons affecter nombre de recherche sur les diffèrent méthode et produit déjà existant sur le marcher. En comparant les avantage et les inconvénient de chaque solution (poids, taille, solidité, maniabilité) nous somme partie sur un système de pince que nous jugions le plus efficace
+Pour pouvoir fixer la base de notre bras articuler nous avons affecter nombre de recherche sur les diffèrent méthode et produit déjà existant sur le marcher. En comparant les avantage et les inconvénient de chaque solution (poids, taille, solidité, maniabilité) nous somme partie sur un système de pince que nous jugions le plus efficace.
 ![image](https://github.com/Broky64/gogit/assets/152379003/a70096a2-988e-4baf-8520-c8fc1abcd587)
 
 ### Régler la hauteur:
 De même que pour la partie sur la base nous avons effectuer nos recherche en se basant sur nos idée et sur ce que nous trouvions comme produit déjà réaliser et existant sur le marcher. Ainsi celons nos préférence personnelle et notre interprétation par rapport au différente solution que nous avion trouver nous avons décider de partir sur un système similaire au bras pliable.
+
 ![image](https://github.com/Broky64/gogit/assets/152379003/fbb1f15d-0a24-4e65-b5b0-0a4e3ec9528d)
 
 ### Bloquer le téléphone:
