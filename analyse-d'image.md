@@ -8,7 +8,9 @@ La fonction detect_circle du fichier detection_cercle.py prend l'image avec seul
 * le détecteur de contours de Canny pour trouver les contours dans l'image. Le paramètre param1 est le seuil fixé pour déterminer quels contours sont suffisamment forts pour être considérés comme des bords.
 * le param2, il s'agit du seuil de l'accumulateur pour les centres de cercles lors de l'étape de détection. Plus ce seuil est petit, plus il y a de risques de détecter de faux cercles. Les cercles correspondant à des valeurs d'accumulateur plus élevées seront renvoyés en premier.
 * le rayon minimal des cercles qui doivent être détecté. (à modifier en fonction du format de l'image d'entrée)
-* Le rayon maximal des cercles qui doivent être détecté. (à modifier en fonction du format de l'image d'entrée)> Tous les cercles trouvées ont donc les coordonnées de leur centre qui est stocké dans la liste circles.
+* Le rayon maximal des cercles qui doivent être détecté. (à modifier en fonction du format de l'image d'entrée). 
+
+Tous les cercles trouvées ont donc les coordonnées de leur centre qui est stocké dans la liste circles.
 ## Détection des couleurs des cercles:
 Maintenant il faut déterminer la couleur des cercles pour savoir si ce sont des pierres blanches ou noirs qui ont été détectés sur le goban. Pour ce faire si des cercles ont été détecté dans grâce à la fonction cv2.houghCircles.=, une boucle parcours la liste avec les coordonnées des centre des cercles, leur rayon est réduit de 10 pixels car les cercles ne sont pas toujours parfaitement centré et le goban peut être pris en compte pour l'analyse de couleur, ce qui n'est pas bon (la réduction du rayon peut être modifié selon le rayon minimal des cercles qui doit être trouvé. un calcul de la moyenne de couleur des pixels est ensuite effectué sur le cercle. Si la moyenne est considéré comme blanche alors le cercle est considéré comme blanc sinon il  est noir.
 ## Fusion des doubles cercles :
