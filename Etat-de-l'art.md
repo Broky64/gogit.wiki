@@ -8,16 +8,25 @@ Avant tous debut de projet nous realison un sadt complet de notre projet. se sad
 * la partie analyse d'image
 * la partie mécanique (bras et bouton)
 
-Ainsi nous avion nos grande partie du projet et pouvions commencer les recherches spécifiques a chaque partie.
-[SADT.pptx](https://github.com/Broky64/gogit/files/14745649/SADT.pptx)
+C'est dans cette partie que nous avons décider que le plus simple pour capturer la partie de jeu de go un bras articuler avec un téléphone poser dessue serai la méthode la plus simple et efficace a réaliser. Ainsi nous avion nos grande partie du projet et pouvions commencer les recherches spécifiques a chaque partie.
+([SADT.pptx](https://github.com/Broky64/gogit/files/14745649/SADT.pptx))
 
 ## Le FAST: 
 Une fois notre SADT terminer ou bien avancer nous avons commencer la recherche de solution permettant de répondre a nos différente problématique et aux fonction que doit réaliser notre système. 
 Nous avons pour cela sépare les diffèrent section de notre système et notamment la partie mécanique.
-
+Tous d'abord la partie concernant le support de téléphone, la partie mécanique de notre projet, que nous avons séparer en 3 section:
+* fixer la base
+* bloquer le téléphone
+* régler la hauteur
+* régler les angles
+### Fixer la base:
+Pour pouvoir fixer la base de notre bras articuler nous avons affecter nombre de recherche sur les diffèrent méthode et produit déjà existant sur le marcher. En comparant les avantage et les inconvénient de chaque solution (poids, taille, solidité, maniabilité) nous somme partie sur un système de pince que nous jugions le plus efficace
 ![image](https://github.com/Broky64/gogit/assets/152379003/a70096a2-988e-4baf-8520-c8fc1abcd587)
-![image](https://github.com/Broky64/gogit/assets/152379003/f681f50a-3352-45e1-8ad3-17d212687643)
+
+### Régler la hauteur de même que pour la partie sur la base nous avons effectuer nos recherche en se basant sur nos idée et sur ce que nous trouvions comme produit déjà réaliser et existant sur le marcher. Ainsi celons nos préférence personnelle et notre interprétation par rapport au différente solution que nous avion trouver nous avons décider de partir sur un système similaire au bras pliable.
 ![image](https://github.com/Broky64/gogit/assets/152379003/fbb1f15d-0a24-4e65-b5b0-0a4e3ec9528d)
+
+![image](https://github.com/Broky64/gogit/assets/152379003/f681f50a-3352-45e1-8ad3-17d212687643)
 ![image](https://github.com/Broky64/gogit/assets/152379003/f4c80134-b1f8-4486-90de-fe54c354e59b)
 ![image](https://github.com/Broky64/gogit/assets/152379003/e715aab6-62fe-4860-8579-d481d6e3c56f)
 
