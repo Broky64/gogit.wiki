@@ -23,10 +23,15 @@ Tous d'abord la partie concernant le support de téléphone, la partie mécaniqu
 Pour pouvoir fixer la base de notre bras articuler nous avons affecter nombre de recherche sur les diffèrent méthode et produit déjà existant sur le marcher. En comparant les avantage et les inconvénient de chaque solution (poids, taille, solidité, maniabilité) nous somme partie sur un système de pince que nous jugions le plus efficace
 ![image](https://github.com/Broky64/gogit/assets/152379003/a70096a2-988e-4baf-8520-c8fc1abcd587)
 
-### Régler la hauteur de même que pour la partie sur la base nous avons effectuer nos recherche en se basant sur nos idée et sur ce que nous trouvions comme produit déjà réaliser et existant sur le marcher. Ainsi celons nos préférence personnelle et notre interprétation par rapport au différente solution que nous avion trouver nous avons décider de partir sur un système similaire au bras pliable.
+### Régler la hauteur:
+De même que pour la partie sur la base nous avons effectuer nos recherche en se basant sur nos idée et sur ce que nous trouvions comme produit déjà réaliser et existant sur le marcher. Ainsi celons nos préférence personnelle et notre interprétation par rapport au différente solution que nous avion trouver nous avons décider de partir sur un système similaire au bras pliable.
 ![image](https://github.com/Broky64/gogit/assets/152379003/fbb1f15d-0a24-4e65-b5b0-0a4e3ec9528d)
 
+### Bloquer le téléphone:
+Pour cette section nous étions, même avant nos recherche de solution plutôt sur de la manière dons nous allions opérer. En effet un système de visse et de crémaillère venant serer le téléphone été pour nous une évidence tend par la faciliter de réalisation que par sont ergonomie et sa maniabilité. Cependant afin d'assurer la fiabilité de cette solution nous avons quand même réaliser une analyse des solution existante que nous avons comparer. Cette analyse nous a conforter dans l'idée que notre solution été la plus adapter vis a vis de notre projet.
 ![image](https://github.com/Broky64/gogit/assets/152379003/f681f50a-3352-45e1-8ad3-17d212687643)
+
+### 
 ![image](https://github.com/Broky64/gogit/assets/152379003/f4c80134-b1f8-4486-90de-fe54c354e59b)
 ![image](https://github.com/Broky64/gogit/assets/152379003/e715aab6-62fe-4860-8579-d481d6e3c56f)
 
