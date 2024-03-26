@@ -44,6 +44,7 @@ Au départ du projet cette partie été la plus incertaine, nous manquions de re
 Pour nous permettre d'approfondir la connaissance de notre sujet et des fonctionnalité que nous souhaitions lui donner. nous avons réaliser un use case qui reprend les diffèrent personne impliquer dans le projet et qui utiliseront notre méthodes afin de ne pas perdre de vus notre objectif. Cela regroupe les acteur du projet et les fonctions qui les lier entre eux et qu'il doive pouvoir accomplir a l'aide de notre projet. 
 [Use case site web.pptx](https://github.com/Broky64/gogit/files/14745123/Use.case.site.web.pptx)
 
-diagramme sequence
+## Diagramme séquence:
+Pour faire suite au use case nous avons réaliser un diagramme séquences afin d'avoir un aperçue d'une utilisation possible de notre system. Cela nous permet de détailler un cas d'utilisation et les diffèrent message entre les fonction ainsi que les succession d'action a réaliser pour obtenir notre résultat. Nous l'avons réaliser de la manière la plus complète et détailler possible. une fois compléter nous avion notre idée fixe et définitive de se a quoi notre programme aller ressembler et les différente fonction et interaction a réaliser pendant sont exécution. 
 ![image](https://github.com/Broky64/gogit/assets/152379003/cbb18b89-f6ae-460a-a079-debe10f924ab)
 
