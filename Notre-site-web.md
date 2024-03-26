@@ -30,7 +30,7 @@ Pare la suite nous avons réaliser de autre page html une page registrer et une 
 Pour chacun de nos codes nous avons réaliser des codes java  pour réaliser les différente action que nous voulions réaliser. Tout d'abord nous avons deux java pour la page d'accueille, deux car nous voulions séparer les codes pour avoir une meilleur visibilité par la suite il seront additionner pour ne former qu'un seule code. Le premier permet l'accès a la camera et la prise de photo et leurre stockage, le second s'occupe de l'ajoute des fichier sgf étranger (autre que ceux réaliser sur le site). Nous avons ensuite un fichier java qui permet la récupération des photo et leur affichage dans la page last game (index3). Ces ici que les photos doivent apparaitre et être stocker. Nous avons également un java pour la création de compte afin de pouvoir conserver les identifiants crée. Enfin un code java permet la vérification des identifiants pour permettre la connexion dans la page log in.
 
 
-## Nous avons également un docker compose:
+## Le docker compose:
 Version Docker Compose :
 La version utilisée est 3.8. Cette version indique la version de la spécification Docker Compose utilisée dans ce fichier. Les fonctionnalités et la syntaxe spécifiques à cette version peuvent différer des versions antérieures ou ultérieures.
 
