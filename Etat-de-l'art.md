@@ -11,15 +11,17 @@ Avant tous debut de projet nous realison un sadt complet de notre projet. se sad
 Ainsi nous avion nos grande partie du projet et pouvions commencer les recherches spécifiques a chaque partie.
 [SADT.pptx](https://github.com/Broky64/gogit/files/14745649/SADT.pptx)
 
-fast 
+## Le FAST: 
+Une fois notre SADT terminer ou bien avancer nous avons commencer la recherche de solution permettant de répondre a nos différente problématique et aux fonction que doit réaliser notre système. 
+Nous avons pour cela sépare les diffèrent section de notre système et notamment la partie mécanique.
 
 ![image](https://github.com/Broky64/gogit/assets/152379003/a70096a2-988e-4baf-8520-c8fc1abcd587)
 ![image](https://github.com/Broky64/gogit/assets/152379003/f681f50a-3352-45e1-8ad3-17d212687643)
 ![image](https://github.com/Broky64/gogit/assets/152379003/fbb1f15d-0a24-4e65-b5b0-0a4e3ec9528d)
 ![image](https://github.com/Broky64/gogit/assets/152379003/f4c80134-b1f8-4486-90de-fe54c354e59b)
- 
-[Use case site web.pptx](https://github.com/Broky64/gogit/files/14745123/Use.case.site.web.pptx)
 ![image](https://github.com/Broky64/gogit/assets/152379003/e715aab6-62fe-4860-8579-d481d6e3c56f)
+
+[Use case site web.pptx](https://github.com/Broky64/gogit/files/14745123/Use.case.site.web.pptx)
 
 diagramme sequence
 ![image](https://github.com/Broky64/gogit/assets/152379003/cbb18b89-f6ae-460a-a079-debe10f924ab)
