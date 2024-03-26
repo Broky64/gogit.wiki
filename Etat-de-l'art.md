@@ -1,6 +1,14 @@
-[Use case site web.pptx](https://github.com/Broky64/gogit/files/14745123/Use.case.site.web.pptx)
-diagramme sequence
-![image](https://github.com/Broky64/gogit/assets/152379003/cbb18b89-f6ae-460a-a079-debe10f924ab)
+# Notre état de l'art du projet
+Afin de pouvoir être dans les meilleures condition a la réussite de notre projet un état de 'art se révéla être une nécessiter. En effet il permet de détailler les différentes fonctionnalité, les solution envisageable et les outils qui nous seront nécessaire a la réussite de notre projet 
+## Le sujet:
+Avant tous début de projet une compréhension approfondie du sujet que nous allons traiter est obligatoire. Notre but réaliser un système permettant la capture de partie de jeu de go en temps réelle et de générer le fichier sgf de la partie en question. 
+## Le SADT:
+Avant tous debut de projet nous realison un sadt complet de notre projet. se sadt represente notre vision globalle du projet que nous voulons realiser au debut. au fure et a mesure de l'avancement du projet nous avons complete ou modifier le sadt pour l'adapter suivant la direction que prener notre projet. Cela nous a permit de découper les différente section a réaliser:
+* la partie serveur 
+* la partie analyse d'image
+* la partie mécanique (bras et bouton)
+ainsi nous avion nos grande partie du projet et pouvions commencer les recherches spécifiques a chaque partie
+[SADT.pptx](https://github.com/Broky64/gogit/files/14745649/SADT.pptx)
 
 fast 
 ![image](https://github.com/Broky64/gogit/assets/152379003/e715aab6-62fe-4860-8579-d481d6e3c56f)
@@ -8,7 +16,11 @@ fast
 ![image](https://github.com/Broky64/gogit/assets/152379003/f681f50a-3352-45e1-8ad3-17d212687643)
 ![image](https://github.com/Broky64/gogit/assets/152379003/fbb1f15d-0a24-4e65-b5b0-0a4e3ec9528d)
 ![image](https://github.com/Broky64/gogit/assets/152379003/f4c80134-b1f8-4486-90de-fe54c354e59b) 
+[Use case site web.pptx](https://github.com/Broky64/gogit/files/14745123/Use.case.site.web.pptx)
+
+diagramme sequence
+![image](https://github.com/Broky64/gogit/assets/152379003/cbb18b89-f6ae-460a-a079-debe10f924ab)
+
+
 logo
 ![MicrosoftTeams-image (14)](https://github.com/Broky64/gogit/assets/152379003/92a64e6e-e3b9-45d1-b789-f7788e2ed20c)
-sadt
-[SADT.pptx](https://github.com/Broky64/gogit/files/14745649/SADT.pptx)
