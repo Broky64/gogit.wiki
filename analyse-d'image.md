@@ -1,5 +1,5 @@
-# Détection des pierres 
-## fonction detect_circles :
+**# Détection des pierres **
+**## fonction detect_circles :**
 ### Détection de cercles :
 La fonction detect_circles du fichier detection_cercle.py prend l'image avec seulement le plateau qui est isolé du reste de l'image. Tout d'abord des filtres sont appliqués sur l'image, elle est convertie en niveau de gris, un flou médian est ensuite appliqué sur l'image puis elle est convertie en binaire c'est à dire noir ou blanc). Tout ceci permet de rendre l'image plus "propre" pour la détection de cercle. la fonction de opencv cv2.HoughCircles est utilisé pour détecter les cercles à partir de l'image une fois que tous les filtres sont appliqués. Les entrées de cette fonction sont : 
 * l'image avec les filtres appliqués
@@ -16,7 +16,7 @@ Tous les cercles trouvées ont donc les coordonnées de leur centre qui est stoc
 Maintenant il faut déterminer la couleur des cercles pour savoir si ce sont des pierres blanches ou noirs qui ont été détectés sur le goban. Pour ce faire si des cercles ont été détecté dans grâce à la fonction cv2.houghCircles.=, une boucle parcours la liste avec les coordonnées des centre des cercles, leur rayon est réduit de 10 pixels car les cercles ne sont pas toujours parfaitement centré et le goban peut être pris en compte pour l'analyse de couleur, ce qui n'est pas bon (la réduction du rayon peut être modifié selon le rayon minimal des cercles qui doit être trouvé. un calcul de la moyenne de couleur des pixels est ensuite effectué sur le cercle. Si la moyenne est considéré comme blanche alors le cercle est considéré comme blanc sinon il  est noir.
 ### Fusion des doubles cercles :
 Certains cercles sont dédoublés malgré le paramètre de distance minimale entre les centres des cercles. Pour remédier à cela, une double boucle for permet de comparer la distance entre les cercles et si certains sont trop proches (ici 50 pixels mais modifiables selon les formats d'image) alors les deux cercles sont supprimés et un nouveau est créer avec son nouveau centre à mi-distance du centre des 2 anciens cercles.
-## Fonction goban :
+**## Fonction goban :**
 Cette fonction permet de diviser l'image en 19 lignes et 19 colonnes, car quand le plateau est isolé du reste de l'image il suffit simplement de diviser l'image en 19x19 ce qui nous donne les bonnes intersections au bon endroit, les intersections sont ensuite stockée dans la liste coordonnees_intersections. Cette fonction utilise les différentes fonctions ci-dessous :
 ### Fonction sort_intersections :
 Cette fonction trie la liste d'intersections de manière particulière en utilisant une clé de tri définie par une fonction lambda.
