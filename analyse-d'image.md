@@ -1,7 +1,9 @@
 # **Détection des pierres**
 ## **fonction detect_circles :**
 ### Détection de cercles :
-La fonction detect_circles du fichier detection_cercle.py prend l'image avec seulement le plateau qui est isolé du reste de l'image. Tout d'abord des filtres sont appliqués sur l'image, elle est convertie en niveau de gris, un flou médian est ensuite appliqué sur l'image puis elle est convertie en binaire c'est à dire noir ou blanc). Tout ceci permet de rendre l'image plus "propre" pour la détection de cercle. la fonction de opencv cv2.HoughCircles est utilisé pour détecter les cercles à partir de l'image une fois que tous les filtres sont appliqués. Les entrées de cette fonction sont : 
+La fonction detect_circles du fichier detection_cercle.py prend l'image avec seulement le plateau qui est isolé du reste de l'image. Tout d'abord des filtres sont appliqués sur l'image, elle est convertie en niveau de gris
+![image](https://github.com/Broky64/gogit/assets/152378744/4923d10b-c693-4039-9943-5fcf3b0850d3)
+, un flou médian est ensuite appliqué sur l'image puis elle est convertie en binaire c'est à dire noir ou blanc). Tout ceci permet de rendre l'image plus "propre" pour la détection de cercle. la fonction de opencv cv2.HoughCircles est utilisé pour détecter les cercles à partir de l'image une fois que tous les filtres sont appliqués. Les entrées de cette fonction sont : 
 * l'image avec les filtres appliqués
 * cv2.HOUGH_GRADIENT qui est une méthode de détection de contours pour calculer le gradient de l'image et qui est ensuite utiliser pour détecter les cercles.
 * le rapport inverse de la résolution de l'accumulateur à la résolution de l'image. Par exemple, si dp=1 , l'accumulateur a la même résolution que l'image d'entrée. Si dp=2 , l'accumulateur a une largeur et une hauteur deux fois moins grandes. L'accumulateur est une structure de données utilisée pour accumuler les votes pour les paramètres des cercles. Plus précisément, dans le cas de la détection de cercles avec la transformée de Hough, l'accumulateur est un tableau bidimensionnel où chaque cellule représente un cercle possible dans l'image.
