@@ -2,7 +2,9 @@
 Nous avons utiliser un Raspberry pie 4 sur laquelle les dossier et serveur web était installer. pour nous connecter au serveur 3 ligne de commande devait etre rentre dans la console:
 
 -sudo chown go:go /var/lib/docker
+
 -sudo chown go:go /var/lib/docker/volumes
+
 -sudo chown go:go /var/lib/docker/volumes/web
 
 Une fois connecter nous pouvons commencer a utiliser le serveur pour accéder au diffèrent code le python avec la commande:
@@ -11,7 +13,7 @@ La commande docker exec -it web_mysql_1 bash permet d'entre dans le sql afin d'i
 Le serveur est compose de 3 index.html qui représente les diffèrent onglet de notre site, un onglet de connexion et un de création de compte. chacun est associer a sont java et css respectif. un code python relie les onglet création et connexion au slq qui stocke les identifier crée et permet d'y accéder.
 
 ## Maquette du site:
-afin d'avoir une idée du site que nous souhaitions concevoir et ainsi pouvoir organiser nos idées nous avion réaliser une maquette simple. cette maquette nous servez de base, de model de référence dans le début du codage du site.
+Afin d'avoir une idée du site que nous souhaitions concevoir et ainsi pouvoir organiser nos idées nous avion réaliser une maquette simple. cette maquette nous servez de base, de model de référence dans le début du codage du site.
 ![MicrosoftTeams-image (15)](https://github.com/Broky64/gogit/assets/152379003/4065812e-6db3-4bbb-a692-0940c6eba601)
 
 ## Le serveur:
