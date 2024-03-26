@@ -55,3 +55,6 @@ La directive depends_on spécifie les dépendances entre les services. Dans cet 
 Commandes :
 Les commandes command spécifient les commandes à exécuter lorsque le conteneur démarre. Par exemple, dans le service apache, une commande est utilisée pour ajouter une directive Include dans le fichier de configuration d'Apache avant de démarrer le serveur HTTP.
 ***
+![image](https://github.com/Broky64/gogit/assets/152379003/f966941f-3952-4459-9abc-80d66de638e0)
+![image](https://github.com/Broky64/gogit/assets/152379003/89ec33c8-e3e5-40c7-8d2a-ae01377fcdbf)
+![image](https://github.com/Broky64/gogit/assets/152379003/e6337ece-aafb-4c29-8990-1c3bba7545d5)
