@@ -40,6 +40,8 @@ Pour cette partie nous étions quelque peut perdu sur la meilleure façons de po
 Au départ du projet cette partie été la plus incertaine, nous manquions de recule et d'information sur le sujet pour réaliser une recherche approfondie. Cependant nous avions quand même réaliser des recherche de solution sur la façon dont nous pouvions réaliser nos différente fonction. Apres réflexion approfondis avec nos tuteure le site web permettant de prendre directement les photos nous satisfaisant comme la solution la plus pratique et adapter. A partir de la méthode d'analyse d'image, après les recherche, la plus simple fut le python. En effet il permettre une plus grand maniabilité et efficacité que les autre type de langage de programmation
 ![image](https://github.com/Broky64/gogit/assets/152379003/e715aab6-62fe-4860-8579-d481d6e3c56f)
 
+## Use case:
+Pour nous permettre d'approfondir la connaissance de notre sujet et des fonctionnalité que nous souhaitions lui donner. nous avons réaliser un use case qui reprend les diffèrent personne impliquer dans le projet et qui utiliseront notre méthodes afin de ne pas perdre de vus notre objectif. Cela regroupe les acteur du projet et les fonctions qui les lier entre eux et qu'il doive pouvoir accomplir a l'aide de notre projet. 
 [Use case site web.pptx](https://github.com/Broky64/gogit/files/14745123/Use.case.site.web.pptx)
 
 diagramme sequence
