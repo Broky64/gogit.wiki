@@ -47,6 +47,3 @@ Pour nous permettre d'approfondir la connaissance de notre sujet et des fonction
 diagramme sequence
 ![image](https://github.com/Broky64/gogit/assets/152379003/cbb18b89-f6ae-460a-a079-debe10f924ab)
 
-
-logo
-![MicrosoftTeams-image (14)](https://github.com/Broky64/gogit/assets/152379003/92a64e6e-e3b9-45d1-b789-f7788e2ed20c)
