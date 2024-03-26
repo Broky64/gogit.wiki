@@ -1,5 +1,5 @@
-# Détection de cercle :
-
+# Détection des pierres :
+## Détection de cercles :
 La fonction detect_circle du fichier detection_cercle.py prend l'image avec seulement le plateau qui est isolé du reste de l'image. Tout d'abord des filtres sont appliqués sur l'image, elle est convertie en niveau de gris, un flou médian est ensuite appliqué sur l'image puis elle est convertie en binaire c'est à dire noir ou blanc). Tout ceci permet de rendre l'image plus "propre" pour la détection de cercle. la fonction de opencv cv2.HoughCircles est utilisé pour détecter les cercles à partir de l'image une fois que tous les filtres sont appliqués. Les entrées de cette fonction sont : 
 -l'image avec les filtres appliqués
 -cv2.HOUGH_GRADIENT qui est une méthode de détection de contours pour calculer le gradient de l'image et qui est ensuite utiliser pour détecter les cercles.
@@ -9,5 +9,8 @@ La fonction detect_circle du fichier detection_cercle.py prend l'image avec seul
 -le param2, il s'agit du seuil de l'accumulateur pour les centres de cercles lors de l'étape de détection. Plus ce seuil est petit, plus il y a de risques de détecter de faux cercles. Les cercles correspondant à des valeurs d'accumulateur plus élevées seront renvoyés en premier.
 -le rayon minimal des cercles qui doivent être détecté. (à modifier en fonction du format de l'image d'entrée)
 -Le rayon maximal des cercles qui doivent être détecté. (à modifier en fonction du format de l'image d'entrée)
-
-Tout ceci nous a permis de détecté des cercles dans l'image. Maintenant il faut déterminer la couleur des cercles pour savoir si ce sont des pierres blanches ou noirs sur le goban.
+Tous les cercles trouvées ont donc les coordonnées de leur centre qui est stocké dans la liste circles.
+## Détection des couleurs des cercles:
+Maintenant il faut déterminer la couleur des cercles pour savoir si ce sont des pierres blanches ou noirs qui ont été détectés sur le goban. Pour ce faire si des cercles ont été détecté dans grâce à la fonction cv2.houghCircles.=, une boucle parcours la liste avec les coordonnées des centre des cercles, leur rayon est réduit de 10 pixels car les cercles ne sont pas toujours parfaitement centré et le goban peut être pris en compte pour l'analyse de couleur, ce qui n'est pas bon (la réduction du rayon peut être modifié selon le rayon minimal des cercles qui doit être trouvé. un calcul de la moyenne de couleur des pixels est ensuite effectué sur le cercle. Si la moyenne est considéré comme blanche alors le cercle est considéré comme blanc sinon il  est noir.
+## Fusion des doubles cercles :
+Certains sont dédoublés malgré les paramètres le paramètre de distance minimale entre les centres des cercles détectés, pour remédier a cela, une boucle 
