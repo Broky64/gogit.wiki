@@ -27,7 +27,8 @@ Nous avons 3 codes index.html qui représente les 3 pages respectif de notre sit
 
 ### Les page de création et connexion:
 Pare la suite nous avons réaliser de autre page html une page registrer et une log in. La page registrer permettez la création d'un compte permettant d'accéder, après s'être loger, a la page d'accueille de notre site. 
-![image](https://github.com/Broky64/gogit/assets/152379003/89ec33c8-e3e5-40c7-8d2a-ae01377fcdbf)En saisissant un mot de passe et une adresse mail vous créiez un compte. ces identifiant ete alors inscrit dans la base de donner sql que nous avons conçu. l'écriture des identifiant dans cette base de donnes est réaliser par un code en python qui va les écrire dedans. Ce même code permet une fois un compte créé de pouvoir a partir de la page de log in d'accéder a la page d'accueille.
+![image](https://github.com/Broky64/gogit/assets/152379003/89ec33c8-e3e5-40c7-8d2a-ae01377fcdbf)
+En saisissant un mot de passe et une adresse mail vous créiez un compte. ces identifiant été alors inscrit dans la base de donner sql que nous avons conçu. l'écriture des identifiant dans cette base de donnes est réaliser par un code en python qui va les écrire dedans. Ce même code permet une fois un compte créé de pouvoir a partir de la page de log in d'accéder a la page d'accueille.
 ![image](https://github.com/Broky64/gogit/assets/152379003/f966941f-3952-4459-9abc-80d66de638e0)
 Il va vérifier si dans la table du sql se trouve les identifiant et mot de passe rentre, si oui on peut accéder a la page sinon on est rediriger vers la page de création de compte. Les deux pages log in est register sont accompagner de leur css respectif qui mette en forme les pages.
 
