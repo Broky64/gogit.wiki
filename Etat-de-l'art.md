@@ -32,8 +32,12 @@ De même que pour la partie sur la base nous avons effectuer nos recherche en se
 Pour cette section nous étions, même avant nos recherche de solution plutôt sur de la manière dons nous allions opérer. En effet un système de visse et de crémaillère venant serer le téléphone été pour nous une évidence tend par la faciliter de réalisation que par sont ergonomie et sa maniabilité. Cependant afin d'assurer la fiabilité de cette solution nous avons quand même réaliser une analyse des solution existante que nous avons comparer. Cette analyse nous a conforter dans l'idée que notre solution été la plus adapter vis a vis de notre projet.
 ![image](https://github.com/Broky64/gogit/assets/152379003/f681f50a-3352-45e1-8ad3-17d212687643)
 
-### 
+### Régler les angles:
+Pour cette partie nous étions quelque peut perdu sur la meilleure façons de pouvoir fixe et règle la position du téléphone poser sur le bras. Différente méthode nous vin et nous étudions les diffèrent façon existante sur le marcher. Apres réflexion sur nos option par rapport au moyen a notre disposition, nous somme venus a la conclusion que un pivot simple fixer avec une vise été le plus adapter. Car en effet notre téléphone na pas besoin de pouvoir être déplacer, une fois le bras installer le téléphone doit juste être a l'horizontale, il na pas de position différente a avoir.
 ![image](https://github.com/Broky64/gogit/assets/152379003/f4c80134-b1f8-4486-90de-fe54c354e59b)
+
+### La prise de photo et l'analyse d'image:
+Au départ du projet cette partie été la plus incertaine, nous manquions de recule et d'information sur le sujet pour réaliser une recherche approfondie. Cependant nous avions quand même réaliser des recherche de solution sur la façon dont nous pouvions réaliser nos différente fonction. Apres réflexion approfondis avec nos tuteure le site web permettant de prendre directement les photos nous satisfaisant comme la solution la plus pratique et adapter. A partir de la méthode d'analyse d'image, après les recherche, la plus simple fut le python. En effet il permettre une plus grand maniabilité et efficacité que les autre type de langage de programmation
 ![image](https://github.com/Broky64/gogit/assets/152379003/e715aab6-62fe-4860-8579-d481d6e3c56f)
 
 [Use case site web.pptx](https://github.com/Broky64/gogit/files/14745123/Use.case.site.web.pptx)
