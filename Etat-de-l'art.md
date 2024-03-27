@@ -1,5 +1,5 @@
 # Notre état de l'art du projet
-Afin de pouvoir être dans les meilleures condition a la réussite de notre projet un état de 'art se révéla être une nécessiter. En effet il permet de détailler les différentes fonctionnalité, les solution envisageable et les outils qui nous seront nécessaire a la réussite de notre projet. 
+Afin de pouvoir être dans les meilleures condition a la réussite de notre projet un état de l'art se révéla être une nécessiter. En effet il permet de détailler les différentes fonctionnalité, les solution envisageable et les outils qui nous seront nécessaire a la réussite de notre projet. 
 ## Le sujet:
 Avant tous début de projet une compréhension approfondie du sujet que nous allons traiter est obligatoire. Notre but réaliser un système permettant la capture de partie de jeu de go en temps réelle et de générer le fichier sgf de la partie en question. 
 ## Le SADT:
