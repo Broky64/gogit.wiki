@@ -6,7 +6,7 @@ La fonction détection scanner est une fonction qui permet de recadrer l'image p
 
 La première chose à faire est de redimensionner l'image d'origine, pour d'une part bien avoir le goban dans l'image, d'autre part diminué le temps de calcul.
 ![image](https://github.com/Broky64/gogit/assets/152379213/59751f28-1d2a-40e4-a2c7-f49683bbeb81)
-![image](https://github.com/Broky64/gogit/assets/152379213/c1a6d08d-3b7b-4c1b-80c2-b0fe3fc74f57)
+![image](https://github.com/Broky64/gogit/assets/152379213/82563a01-17ca-4ffb-918f-125b67fe3976)
 
 Pour faire on passe notre image en niveau de gris afin de d'étudier l'intensité lumineuse de chaque pixels.
 On utilise la fonction Open CV "cv2.cvtColor(img1, cv.COLOR_BGR2GRAY)"
