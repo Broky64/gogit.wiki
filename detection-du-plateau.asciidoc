@@ -1,5 +1,5 @@
 # détection du plateau
-## prétraitement de l'image
+## prétraitement de l'image:
 La fonction détection scanner est une fonction qui permet de recadrer l'image pour n'avoir que le goban à étudier.
 
 ![image](https://github.com/Broky64/gogit/assets/152379213/ff6cc8ca-6e4e-4361-97f1-1e12dd1b4c3f)
@@ -17,7 +17,8 @@ On applique à l'image un effet de flou cela permet de mieux distinguer caracté
 On utilise la fonction Open CV "cv.GaussianBlur(gray,(9,9),0)", le flou gaussien permet d'accorder plus d'importance au pixels juste à coté que ceux éloignées du pixel étudier.
 ![image](https://github.com/Broky64/gogit/assets/152379213/24926d75-19b1-4897-a3ef-6fda1a001afb)
 
-On detecte les lignes avec un filtre de canny "cv.Canny(blur,75,200, apertureSize=3)". Les valeurs 75 et 200 permettent de jauger si une ligne détectée sera considéré comme une vrai ligne ou non (en dessous de 75 on considère que ce n'est pas une ligne, au dessus de 200 on considère que si, et entre les deux il faut qu'une partie de la ligne soit au dessus de 200), les valeurs associé à chaque pixel vient d'un calcule du gradient par rapport à l'intensité lumineuse.
+##traitement des informations
+On détecte les lignes avec un filtre de canny "cv.Canny(blur,75,200, apertureSize=3)". Les valeurs 75 et 200 permettent de jauger si une ligne détectée sera considéré comme une vrai ligne ou non (en dessous de 75 on considère que ce n'est pas une ligne, au dessus de 200 on considère que si, et entre les deux il faut qu'une partie de la ligne soit au dessus de 200), les valeurs associé à chaque pixel vient d'un calcule du gradient par rapport à l'intensité lumineuse.
 ![image](https://github.com/Broky64/gogit/assets/152379213/ae98fcc8-cd42-417e-95bc-fe6a0a2c60f9)
 
 on trouve et on dessine les contours à partir de l'image précédente en éliminant tout contours intérieur d'un plus grand contours et en sélectionnant les points intéressants du contour avec "cv.findContours(edge, cv.RETR_EXTERNAL, cv.CHAIN_APPROX_SIMPLE)"
