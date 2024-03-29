@@ -39,6 +39,8 @@ Il faut préalablement réorganisées l'ordre des coins du goban pour que la tra
 
 
 ### Problème à résoudre
-- Il arrive parfois que sur certaines photos le recadrage se face par rapport au plateau entier plutôt que par rapport à la grille du goban. L'angle de la photo semble être en cause et avec une photo prise avec le bras il n'y a pas de problème.
-
+- Il arrive parfois que sur certaines photos le recadrage se face par rapport au plateau entier plutôt que par rapport à la grille du goban. L'angle de la photo semble être en cause. Cependant il n'y a pas de problème avec une photo prise avec un petit angle(40deg par rapport à la verticale);
+- le recadrage créer des problèmes dans la suite du traitement. En effet la résolution de l'image baisse et les pierres sur le plateau deviennent moins distinguables;
+- le redimensionnement avec la fonction "cv.resize()" déforme l'image. Pourtant le redimensionnement est fait proportionnellement à l'image d'origine. 
+Avoir une image non déformé permettrais d'avoir des caractéristiques plus propre pour la suite du traitement.
  
