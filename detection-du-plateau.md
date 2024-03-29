@@ -32,9 +32,13 @@ si oui on dessine des cercles autour de la position des coins:
 Pour finir, on transforme l'image avec "cv.warpPerspective(image, matrix, (width, height),flags=cv.INTER_LINEAR)" qui modifie la perspective de l'image après le calcul d'une matrice de passage vers une nouvelle image ayant les 4 coins qui correspondent à 4 coordonnées préalablement données.
 ![image](https://github.com/Broky64/gogit/assets/152379213/1c2b9c60-d61f-4511-9558-666f0dc8bae0)
 src: https://thinkinfi.medium.com/
- Il faut préalablement réorganisées l'ordre des coins du goban pour que la transformation de l'image puisse se faire.
+
+Il faut préalablement réorganisées l'ordre des coins du goban pour que la transformation de l'image puisse se faire.
 
 ![image](https://github.com/Broky64/gogit/assets/152379213/424d5ebd-d0c1-46c1-a6c1-eb8717bd2641)
 
+
+### Problème à résoudre
+- Il arrive parfois que sur certaines photos le recadrage se face par rapport au plateau entier plutôt que par rapport à la grille du goban. L'angle de la photo semble être en cause et avec une photo prise avec le bras il n'y a pas de problème.
 
  
