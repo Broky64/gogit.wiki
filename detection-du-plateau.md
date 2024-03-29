@@ -24,7 +24,7 @@ On détecte les lignes avec un filtre de canny "cv.Canny(blur,75,200, apertureSi
 On trouve les contours à partir de l'image précédente avec "cv.findContours(edge, cv.RETR_EXTERNAL, cv.CHAIN_APPROX_SIMPLE)"; "RETR_EXTERNAL" élimine les contours à intérieur d'un plus grand contours et "CHAIN_APPROX_SIMPLE" sélectionne les points intéressants du contour pour avoir une forme plus propre du contour.
 ![image](https://github.com/Broky64/gogit/assets/152379213/7a067149-d504-4276-9784-7a7bc4f18011)
 
-On identifie le plus grand contour fermé, après approximation de sa forme on vérifie s'il a bien 4 coins
+On identifie le plus grand contour fermé avec "cv.arcLength(c,True)", après approximation de sa forme avec "cv.approxPolyDP(c,0.02*peri,True)", on vérifie s'il a bien 4 coins 
 si oui on dessine des cercles autour de la position des coins:
 ![image](https://github.com/Broky64/gogit/assets/152379213/f53fb4b0-ba52-460d-b0c9-ebbfcb1d21fc)
 
